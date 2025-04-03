@@ -199,7 +199,7 @@ static void BM_StdQueueWithMutex(benchmark::State& state) {
     state.SetItemsProcessed(state.iterations() * buffer_size * 2); // Enqueue + dequeue
 }
 
-// Register the benchmarks
+// Register the benchmarks (Uncomment as per usage)
 BENCHMARK(BM_SingleThreadedEnqueue)->RangeMultiplier(2)->Range(64, 1024);
 BENCHMARK(BM_SingleThreadedDequeue)->RangeMultiplier(2)->Range(64, 1024);
 BENCHMARK(BM_StdQueueWithMutex)->RangeMultiplier(2)->Range(64, 1024);

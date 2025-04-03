@@ -21,9 +21,6 @@ else()
     set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} -O3")
 endif()
 
-# Enable optimization for Release builds
-set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} -O3")
-
 # Add the executable
 add_executable(ring_buffer_demo src/main.cpp)
 target_include_directories(ring_buffer_demo PRIVATE include)
